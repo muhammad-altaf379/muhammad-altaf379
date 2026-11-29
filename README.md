@@ -7,6 +7,10 @@ I build free AI tools and web products, and I have spent almost 6 years in SEO a
 **Founder of [AI Tech Track](https://aitechtrack.com)** — 61 free AI tools, live and in use.
 **Founder of [EngineerAlerts](https://engineeralerts.com)** — engineering jobs, scholarships and online calculators for Pakistani engineers and students.
 
+## Also built
+
+**[Resume Builder — Elite Digital Utility Suite](https://resumebuilder.engineeralerts.com/)** — a 70+ tool workspace I developed on EngineerAlerts: an ATS-friendly resume builder, LinkedIn profile optimizer and job match analyzer; 20+ engineering and instrumentation tools and simulators; IELTS and PTE converters and scholarship eligibility checkers; research and thesis tools; and PDF and image utilities — all free, no sign-up.
+
 ## What I build
 
 - **[free-ai-tools](https://github.com/muhammad-altaf379/free-ai-tools)** — the flagship builders from AI Tech Track: AI image, video and music (Suno) prompt builders, an LLM API cost calculator, a YouTube title generator and more. Vanilla JavaScript, no sign-up, everything runs in the browser.
