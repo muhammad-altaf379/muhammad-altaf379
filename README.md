@@ -27,10 +27,13 @@ I build free AI tools and web products, and I have spent almost 6 years in SEO a
 
 ## Certifications
 
+- **Generative AI for Digital Marketing Specialization** — IBM · SkillUp (August 2026)
+- **2026 AI SEO Tools and Techniques (LLM SEO, GEO, AEO) Specialization** — Alex Genadinik (October 2026)
+- **SEO Masterclass with AI SEO: Beginner to Advanced Specialization** — Alex Genadinik (November 2026)
+- **Local Marketing: SEO, Business Networking, and Website Specialization** — Alex Genadinik (November 2026)
 - **IBM Generative AI Engineering** — IBMC College
-- Certified in **SEO**
-- Certified in **Web Development Workflows**
 - Certified in **AI Product Management**
+- Certified in **Web Development Workflows**
 - Certified in **Soft Skills**
 - **Certified CV & ATS Resume Expert** — founder of Tech CV Experts, a CV and career-branding service for engineers and technical professionals
 
